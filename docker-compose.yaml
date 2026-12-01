@@ -113,7 +113,7 @@ services:
     hostname: slave-file
 
   redis:
-    image: redis:8.10.3
+    image: redis:8.12.0
     mem_limit: 64m
     command: redis-server --save "" --appendonly no
 
