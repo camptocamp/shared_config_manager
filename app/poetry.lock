@@ -432,14 +432,14 @@ virtualenv = ["virtualenv (>=20.36.1)"]
 
 [[package]]
 name = "c2casgiutils"
-version = "0.14.0"
+version = "0.15.0"
 description = "Common utilities for Camptocamp ASGI applications"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "c2casgiutils-0.14.0-py3-none-any.whl", hash = "sha256:164bc2291d281da7f0379b9c1d5868a9f41135c6a8b05a9424306ea04fab2fa1"},
-    {file = "c2casgiutils-0.14.0.tar.gz", hash = "sha256:7f5d3a272a3348103b4c88acb09b6a312fc1fb480aa89361b0dba676e2d37705"},
+    {file = "c2casgiutils-0.15.0-py3-none-any.whl", hash = "sha256:c86dabab9afc7f3fbcbaef490d9f66f5329e42f4e12c9db1bdeae36c7827ae97"},
+    {file = "c2casgiutils-0.15.0.tar.gz", hash = "sha256:e3679fa5b8c210ecd7c6918f74eb451ea0f37677c812172c50fea802851c9632"},
 ]
 
 [package.dependencies]
@@ -448,20 +448,20 @@ aiohttp = "*"
 anyio = "*"
 fastapi = {version = "*", extras = ["standard"], optional = true, markers = "extra == \"fastapi\""}
 prometheus-client = "*"
-prometheus-fastapi-instrumentator = "*"
+prometheus-fastapi-instrumentator = {version = "*", optional = true, markers = "extra == \"prometheus\""}
 pydantic-settings = "*"
 pyjwt = "*"
 pyyaml = "*"
 redis = "*"
-sentry-sdk = {version = "*", extras = ["fastapi"]}
+sentry-sdk = {version = ">=3,<4", extras = ["fastapi"], optional = true, markers = "extra == \"sentry\""}
 sqlalchemy = {version = "*", optional = true, markers = "extra == \"sqlalchemy\""}
 
 [package.extras]
 alembic = ["alembic", "sqlalchemy"]
-all = ["alembic", "fastapi[standard]", "prometheus-fastapi-instrumentator", "sentry-sdk[fastapi]", "sqlalchemy"]
+all = ["alembic", "fastapi[standard]", "prometheus-fastapi-instrumentator", "sentry-sdk[fastapi] (>=3,<4)", "sqlalchemy"]
 fastapi = ["fastapi[standard]"]
 prometheus = ["prometheus-fastapi-instrumentator"]
-sentry = ["sentry-sdk[fastapi]"]
+sentry = ["sentry-sdk[fastapi] (>=3,<4)"]
 sqlalchemy = ["sqlalchemy"]
 
 [[package]]
@@ -4620,4 +4620,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14,<3.15"
-content-hash = "c3e6e5a25aec435df747415fbe7e631c32bd613db6e7e3c017af7800f1897bfc"
+content-hash = "37ad94367c66da4937022c64c0ad3f2f0ccffc4e4ccdfa849ba9bceb7a6584a0"
