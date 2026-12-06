@@ -396,14 +396,14 @@ virtualenv = ["virtualenv (>=20.17) ; python_version >= \"3.10\" and python_vers
 
 [[package]]
 name = "c2casgiutils"
-version = "0.14.0"
+version = "0.15.0"
 description = "Common utilities for Camptocamp ASGI applications"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "c2casgiutils-0.14.0-py3-none-any.whl", hash = "sha256:164bc2291d281da7f0379b9c1d5868a9f41135c6a8b05a9424306ea04fab2fa1"},
-    {file = "c2casgiutils-0.14.0.tar.gz", hash = "sha256:7f5d3a272a3348103b4c88acb09b6a312fc1fb480aa89361b0dba676e2d37705"},
+    {file = "c2casgiutils-0.15.0-py3-none-any.whl", hash = "sha256:c86dabab9afc7f3fbcbaef490d9f66f5329e42f4e12c9db1bdeae36c7827ae97"},
+    {file = "c2casgiutils-0.15.0.tar.gz", hash = "sha256:e3679fa5b8c210ecd7c6918f74eb451ea0f37677c812172c50fea802851c9632"},
 ]
 
 [package.dependencies]
@@ -412,20 +412,20 @@ aiohttp = "*"
 anyio = "*"
 fastapi = {version = "*", extras = ["standard"], optional = true, markers = "extra == \"fastapi\""}
 prometheus-client = "*"
-prometheus-fastapi-instrumentator = "*"
+prometheus-fastapi-instrumentator = {version = "*", optional = true, markers = "extra == \"prometheus\""}
 pydantic-settings = "*"
 pyjwt = "*"
 pyyaml = "*"
 redis = "*"
-sentry-sdk = {version = "*", extras = ["fastapi"]}
+sentry-sdk = {version = ">=3,<4", extras = ["fastapi"], optional = true, markers = "extra == \"sentry\""}
 sqlalchemy = {version = "*", optional = true, markers = "extra == \"sqlalchemy\""}
 
 [package.extras]
 alembic = ["alembic", "sqlalchemy"]
-all = ["alembic", "fastapi[standard]", "prometheus-fastapi-instrumentator", "sentry-sdk[fastapi]", "sqlalchemy"]
+all = ["alembic", "fastapi[standard]", "prometheus-fastapi-instrumentator", "sentry-sdk[fastapi] (>=3,<4)", "sqlalchemy"]
 fastapi = ["fastapi[standard]"]
 prometheus = ["prometheus-fastapi-instrumentator"]
-sentry = ["sentry-sdk[fastapi]"]
+sentry = ["sentry-sdk[fastapi] (>=3,<4)"]
 sqlalchemy = ["sqlalchemy"]
 
 [[package]]
@@ -3204,68 +3204,28 @@ files = [
 
 [[package]]
 name = "sentry-sdk"
-version = "2.66.1"
+version = "3.0.2"
 description = "Python client for Sentry (https://sentry.io)"
 optional = false
-python-versions = ">=3.6"
+python-versions = ">=3.7"
 groups = ["main"]
 files = [
-    {file = "sentry_sdk-2.66.1-py3-none-any.whl", hash = "sha256:86002793161d9a95ef04bdd8d442e9bfece5d989b755f05d6360215094a7aff6"},
-    {file = "sentry_sdk-2.66.1.tar.gz", hash = "sha256:f882fb08710c5f8bfc603aafa3e901b384009a19cc3f76a572b863392ee81cdc"},
+    {file = "sentry_sdk-3.0.2-py3-none-any.whl", hash = "sha256:28d9a54cfd3a278618ebb883c1eb93957505f0688d4c15c8ffc9c56ec3bc7c19"},
+    {file = "sentry_sdk-3.0.2.tar.gz", hash = "sha256:373f0a15aec8faccfac73bc5e2936224b3ed0802d4316065d418ff3898b9a2da"},
 ]
 
 [package.dependencies]
 certifi = "*"
-fastapi = {version = ">=0.79.0", optional = true, markers = "extra == \"fastapi\""}
 urllib3 = ">=1.26.11"
 
 [package.extras]
-aiohttp = ["aiohttp (>=3.5)"]
-anthropic = ["anthropic (>=0.16)"]
-arq = ["arq (>=0.23)"]
 asyncio = ["httpcore[asyncio] (==1.*)"]
-asyncpg = ["asyncpg (>=0.23)"]
-beam = ["apache-beam (>=2.12)"]
-bottle = ["bottle (>=0.12.13)"]
-celery = ["celery (>=3)"]
-celery-redbeat = ["celery-redbeat (>=2)"]
-chalice = ["chalice (>=1.16.0)"]
-clickhouse-driver = ["clickhouse-driver (>=0.2.0)"]
-django = ["django (>=1.8)"]
-falcon = ["falcon (>=1.4)"]
-fastapi = ["fastapi (>=0.79.0)"]
-flask = ["blinker (>=1.1)", "flask (>=0.11)", "markupsafe"]
-google-genai = ["google-genai (>=1.29.0)"]
+flask = ["blinker (>=1.1)", "flask", "markupsafe"]
 grpcio = ["grpcio (>=1.21.1)", "protobuf (>=3.8.0)"]
 http2 = ["httpcore[http2] (==1.*)"]
-httpx = ["httpx (>=0.16.0)"]
-huey = ["huey (>=2)"]
-huggingface-hub = ["huggingface_hub (>=0.22)"]
-langchain = ["langchain (>=0.0.210)"]
-langgraph = ["langgraph (>=0.6.6)"]
-launchdarkly = ["launchdarkly-server-sdk (>=9.8.0)"]
-litellm = ["litellm (>=1.77.5,!=1.82.7,!=1.82.8)"]
-litestar = ["litestar (>=2.0.0)"]
-loguru = ["loguru (>=0.5)"]
-mcp = ["mcp (>=1.15.0)"]
-openai = ["openai (>=1.0.0)", "tiktoken (>=0.3.0)"]
-openfeature = ["openfeature-sdk (>=0.7.1)"]
-opentelemetry = ["opentelemetry-distro (>=0.35b0)"]
-opentelemetry-experimental = ["opentelemetry-distro"]
 opentelemetry-otlp = ["opentelemetry-distro[otlp] (>=0.35b0)"]
 pure-eval = ["asttokens", "executing", "pure_eval"]
-pydantic-ai = ["pydantic-ai (>=1.0.0)"]
-pymongo = ["pymongo (>=3.1)"]
-pyspark = ["pyspark (>=2.4.4)"]
-quart = ["blinker (>=1.1)", "quart (>=0.16.1)"]
-rq = ["rq (>=0.6)"]
-sanic = ["sanic (>=0.8)"]
-sqlalchemy = ["sqlalchemy (>=1.2)"]
-starlette = ["starlette (>=0.19.1)"]
-starlite = ["starlite (>=1.48)"]
-statsig = ["statsig (>=0.55.3)"]
-tornado = ["tornado (>=6)"]
-unleash = ["UnleashClient (>=6.0.1)"]
+quart = ["blinker (>=1.1)", "quart"]
 
 [[package]]
 name = "setoptconf-tmp"
@@ -4152,4 +4112,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14,<3.15"
-content-hash = "54ddc0f48e09b61d8636a0f39fa81e366ecf85eee185179cf881a0bcb066a23e"
+content-hash = "b899bacb8e09e58ac058df04dcd5c31533ae7a2fa4dc90ad97eb5468cb98e06b"
