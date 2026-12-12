@@ -18,7 +18,7 @@ camptocamp/shared_config_manager:latest:
   ubuntu_26_04/dpkg: 1.23.7ubuntu1
   ubuntu_26_04/e2fsprogs: 1.47.2-3ubuntu4
   ubuntu_26_04/findutils: 4.10.0-3build2
-  ubuntu_26_04/gcc-16-base: 16-20260322-1ubuntu1
+  ubuntu_26_04/gcc-16-base: 16-20260322-1ubuntu1.1
   ubuntu_26_04/gettext-base: 0.23.2-1
   ubuntu_26_04/git: 1:2.53.0-1ubuntu1.2
   ubuntu_26_04/git-man: 1:2.53.0-1ubuntu1.2
@@ -54,7 +54,7 @@ camptocamp/shared_config_manager:latest:
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libffi8: 3.5.2-4
   ubuntu_26_04/libfido2-1: 1.16.0-2build1
-  ubuntu_26_04/libgcc-s1: 16-20260322-1ubuntu1
+  ubuntu_26_04/libgcc-s1: 16-20260322-1ubuntu1.1
   ubuntu_26_04/libgcrypt20: 1.12.0-2ubuntu1.1
   ubuntu_26_04/libgdbm-compat4t64: 1.26-1build1
   ubuntu_26_04/libgdbm6t64: 1.26-1build1
@@ -105,7 +105,7 @@ camptocamp/shared_config_manager:latest:
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh2-1t64: 1.11.1-1ubuntu0.26.04.4
   ubuntu_26_04/libssl3t64: 3.5.5-1ubuntu3.8
-  ubuntu_26_04/libstdc++6: 16-20260322-1ubuntu1
+  ubuntu_26_04/libstdc++6: 16-20260322-1ubuntu1.1
   ubuntu_26_04/libsystemd0: 259.5-0ubuntu3.4
   ubuntu_26_04/libtasn1-6: 4.21.0-2
   ubuntu_26_04/libtinfo6: 6.6+20251231-1
