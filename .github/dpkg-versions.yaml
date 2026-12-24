@@ -37,9 +37,9 @@ camptocamp/shared_config_manager:latest:
   ubuntu_26_04/libbrotli1: 1.2.0-3ubuntu0.1
   ubuntu_26_04/libbsd0: 0.12.2-2build2
   ubuntu_26_04/libbz2-1.0: 1.0.8-6ubuntu0.1
-  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.8
-  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.8
-  ubuntu_26_04/libc6: 2.43-2ubuntu2.8
+  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.9
+  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.9
+  ubuntu_26_04/libc6: 2.43-2ubuntu2.9
   ubuntu_26_04/libcap-ng0: 0.8.5-4build5
   ubuntu_26_04/libcbor0.10: 0.10.2-2ubuntu3
   ubuntu_26_04/libcom-err2: 1.47.2-3ubuntu4
@@ -50,7 +50,7 @@ camptocamp/shared_config_manager:latest:
   ubuntu_26_04/libdebconfclient0: 0.280ubuntu1
   ubuntu_26_04/libedit2: 3.1-20251016-1
   ubuntu_26_04/liberror-perl: 0.17030-1ubuntu0.26.04.1
-  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.5
+  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.6
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libffi8: 3.5.2-4
   ubuntu_26_04/libfido2-1: 1.16.0-2build1
