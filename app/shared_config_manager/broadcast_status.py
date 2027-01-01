@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Camptocamp SA
+# Copyright (c) 2026-2027, Camptocamp SA
 from typing import Literal
 
 from c2casgiutils.auth import AuthConfig  # noqa: TC002

@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Camptocamp SA
+# Copyright (c) 2026-2027, Camptocamp SA
 import shutil
 from pathlib import Path
 from tempfile import mkdtemp
