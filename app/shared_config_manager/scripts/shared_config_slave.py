@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026, Camptocamp SA
+# Copyright (c) 2026-2027, Camptocamp SA
 
 import argparse
 import asyncio
