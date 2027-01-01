@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Camptocamp SA
+# Copyright (c) 2026-2027, Camptocamp SA
 from anyio import Path
 
 from shared_config_manager.sources.ssh import SshBaseSource
