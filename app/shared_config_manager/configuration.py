@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Camptocamp SA
+# Copyright (c) 2026-2027, Camptocamp SA
 from typing import TYPE_CHECKING, Literal, TypedDict
 
 from pydantic import BaseModel
